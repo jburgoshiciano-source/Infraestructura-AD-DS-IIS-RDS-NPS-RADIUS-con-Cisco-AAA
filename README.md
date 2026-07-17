@@ -32,7 +32,7 @@ Implementar una infraestructura de laboratorio con Active Directory, Servicios d
 **Dominio:** lab.local
 **Grupos de autorización:** RADIUS_Nivel15 (privilegio 15) y RADIUS_Nivel1 (privilegio 1), OU RDS-Lab.
 
-## Capturas de pantalla y configuración
+## Configuración
 
 ### 1. Servicios de Escritorio Remoto (RDS)
 - RemoteApp `msedge` publicada y accesible desde RD Web Client (`https://192.168.79.130/RDWeb/webclient/index.html`).
